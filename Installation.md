@@ -1,0 +1,1 @@
+To install bundle is by using composer 
