@@ -12,4 +12,4 @@ After the configuration done, run the codes as follow:
 
 2. `php app/console assetic:dump`
 
-Those two commands are used to output the CSS or Javascript produces by the bundle
+Those two commands are used to output the CSS or Javascript produces by the bundle. In `prod` environment, we need using `--env=prod` flag.
